@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taller Than Most®</title>
+<style>
+body {
+    margin: 0;
+    font-family: Helvetica, Arial, sans-serif;
+    background: #f8f8f8;
+    color: #111;
+}
+header {
+    padding: 100px 20px;
+    text-align: center;
+}
+h1 {
+    font-size: 48px;
+    font-weight: 300;
+    letter-spacing: 4px;
+}
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    border: 2px solid #111;
+    text-decoration: none;
+    color: #111;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+.button:hover {
+    background: #111;
+    color: white;
+}
+footer {
+    text-align: center;
+    padding: 40px;
+    font-size: 14px;
+    color: #666;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>TALLER THAN MOST®</h1>
+    <p>Premium garments tailored for elevated proportions. Precision fit. Refined design. Made for those who stand above the standard.</p>
+    <a href="#" class="button">Shop Launching Soon</a>
+</header>
+
+<footer>
+© 2026 Taller Than Most® – All Rights Reserved
+</footer>
+
+</body>
+</html>
